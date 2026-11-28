@@ -2,10 +2,12 @@ import Botao from "./components/Botao";
 import Cabecalho from "./components/Cabecalho"
 import Secao from "./components/Secao";
 import Card from "./components/Card";
+import Header from "./components/Header";
 
 export default function App() { 
   return (
     <div className="app"> 
+      <Header />
 
       <Cabecalho 
         titulo="Aula React — Componentes e Hooks" 
